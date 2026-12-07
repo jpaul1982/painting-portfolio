@@ -22,6 +22,7 @@ export const works = [
   { id: 'corgi', title: 'Corgi', series: 'Pets', status: 'available',medium: 'Oil', year: 2025, image: '/works/corgi.jpg' },
   { id: 'yorkie', title: 'Yorki', series: 'Pets', status: 'available', medium: 'Oil', year: 2025, image: '/works/yorkie.jpg' },
   { id: 'border-collie', title: 'Border Collie', status: 'available', series: 'Pets', medium: 'Oil', image: '/works/border-collie.jpg' },
+   { id: 'wolf', title: 'Wolf - all prima', status: 'available', series: 'Pets', medium: 'Oil', image: '/works/wolf.jpg' },
   { id: 'chocolate-lab', title: 'Gretchen’s Lab', status: 'nfs',series: 'Pets', medium: 'Oil', year: 2025, image: '/works/chocolate-lab.jpg' },
   { id: 'boston-terrier', title: 'Boston Terrier', status: 'nfs', series: 'Pets', medium: 'Oil', image: '/works/boston-terrier.jpg' },
   { id: 'horse', title: 'Horse', series: 'Pets', status: 'sold', medium: 'Oil', image: '/works/horse.jpg' },
