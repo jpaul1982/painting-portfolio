@@ -5,8 +5,8 @@ export default function Contact() {
     <section className="section contact" id="contact">
       <h2 className="reveal">Commissions <em>&amp; enquiries</em></h2>
       <p>
-        I take a small number of commissions each year — landscapes, still lifes and portraits from life.
-        For purchases, studio visits or exhibition enquiries, write to me.
+        I’m always glad to take on new commissions — portraits of people and their animals, still lifes and murals,
+        painted from life or from your photographs. For commissions, purchases or any other enquiries, write to me.
       </p>
       <a className="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
       <p className="contact-sub">

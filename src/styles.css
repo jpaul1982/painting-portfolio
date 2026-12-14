@@ -101,8 +101,9 @@ h1 em, h2 em, h3 em { color: var(--ochre); }
   display: flex; flex-direction: column; justify-content: flex-end;
   padding: clamp(40px, 7vw, 96px) var(--gutter);
 }
-.hero h1 { font-size: clamp(64px, 9.5vw, 156px); font-style: italic; margin-bottom: 32px; }
+.hero h1 { font-size: clamp(56px, 8.4vw, 140px); font-style: italic; margin-bottom: 32px; }
 .hero h1 .amp { font-style: normal; color: var(--ochre); }
+.hero h1 .nowrap { white-space: nowrap; }
 .hero-tagline { max-width: 26em; color: #e8cfb0; margin: 0 0 28px; font-size: 16px; }
 .text-link {
   align-self: flex-start; text-decoration: none; color: var(--ochre);

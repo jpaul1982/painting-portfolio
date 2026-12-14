@@ -11,7 +11,7 @@ export default function Hero() {
       <div className="hero-text">
         <p className="eyebrow">Oil painter · {site.location}</p>
         <h1>
-          Portraits,<br />pets <span className="amp">&amp;</span><br /><em>still life</em>
+          Portraits,<br /><span className="nowrap">animals <span className="amp">&amp;</span></span><br /><em>still life</em>
         </h1>
         <p className="hero-tagline">{site.tagline}</p>
         <Link to="/work" className="text-link">View the work →</Link>

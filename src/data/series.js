@@ -8,7 +8,7 @@ import { works } from './works.js'
 //   description: a line or two shown at the top of the series page
 //   cover:       the id of the piece to show on the series card (defaults to the first piece)
 export const seriesInfo = {
-  // 'Pets': { description: 'Commissioned portraits of dogs, horses and other companions.', cover: 'corgi' },
+  // 'Animals': { description: 'Commissioned portraits of dogs, horses and other companions.', cover: 'corgi' },
 }
 
 export const slugify = (name) =>
