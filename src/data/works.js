@@ -15,15 +15,16 @@ export const works = [
 
   // Animals
   { id: 'german-shepherd', title: 'German Shepherd', series: 'Animals', status: 'available', medium: 'Oil', year: 2025, image: '/works/german-shepherd.jpg' },
-  { id: 'springer-spaniel', title: 'Springer with Ball',status: 'nfs', series: 'Animals', medium: 'Oil', year: 2025, image: '/works/springer-spaniel.jpg' },
+  { id: 'springer-spaniel', title: 'Springer with Ball', status: 'nfs', series: 'Animals', medium: 'Oil', year: 2025, image: '/works/springer-spaniel.jpg' },
+  { id: 'dove', title: 'Dove - all prima', status: 'available', series: 'Animals', medium: 'Oil', image: '/works/dove_alla_prima.jpg' },
   { id: 'ibizan-hound', title: 'Ibizan Hound', status: 'nfs', series: 'Animals', medium: 'Oil', image: '/works/ibizan-hound.jpg' },
-  { id: 'pit', title: 'Pitt', series: 'Animals',status: 'nfs', medium: 'Oil', image: '/works/pit.jpg' },
-  { id: 'luna', title: 'Luna', series: 'Animals', status: 'nfs',medium: 'Oil', year: 2025, image: '/works/luna.jpg' },
-  { id: 'corgi', title: 'Corgi', series: 'Animals', status: 'available',medium: 'Oil', year: 2025, image: '/works/corgi.jpg' },
+  { id: 'pit', title: 'Pitt', series: 'Animals', status: 'nfs', medium: 'Oil', image: '/works/pit.jpg' },
+  { id: 'luna', title: 'Luna', series: 'Animals', status: 'nfs', medium: 'Oil', year: 2025, image: '/works/luna.jpg' },
+  { id: 'corgi', title: 'Corgi', series: 'Animals', status: 'available', medium: 'Oil', year: 2025, image: '/works/corgi.jpg' },
   { id: 'yorkie', title: 'Yorki', series: 'Animals', status: 'available', medium: 'Oil', year: 2025, image: '/works/yorkie.jpg' },
   { id: 'border-collie', title: 'Border Collie', status: 'available', series: 'Animals', medium: 'Oil', image: '/works/border-collie.jpg' },
-   { id: 'wolf', title: 'Wolf - all prima', status: 'available', series: 'Animals', medium: 'Oil', image: '/works/wolf.jpg' },
-  { id: 'chocolate-lab', title: 'Gretchen’s Lab', status: 'nfs',series: 'Animals', medium: 'Oil', year: 2025, image: '/works/chocolate-lab.jpg' },
+  { id: 'wolf', title: 'Wolf - all prima', status: 'available', series: 'Animals', medium: 'Oil', image: '/works/wolf.jpg' },
+  { id: 'chocolate-lab', title: 'Gretchen’s Lab', status: 'nfs', series: 'Animals', medium: 'Oil', year: 2025, image: '/works/chocolate-lab.jpg' },
   { id: 'boston-terrier', title: 'Boston Terrier', status: 'nfs', series: 'Animals', medium: 'Oil', image: '/works/boston-terrier.jpg' },
   { id: 'horse', title: 'Horse', series: 'Animals', status: 'sold', medium: 'Oil', image: '/works/horse.jpg' },
   { id: 'golden-retriever', title: 'Golden Retriever', status: 'nfs', series: 'Animals', medium: 'Oil', image: '/works/golden-retriever.jpg' },
@@ -39,7 +40,7 @@ export const works = [
   // Drawings
   { id: 'little-girl', title: 'Girl, Looking Down', series: 'Drawings', status: 'nfs', medium: 'Graphite', image: '/works/little-girl.jpg' },
   { id: 'charcoal-dog', title: 'Cane Corso', series: 'Drawings', status: 'nfs', medium: 'Charcoal', image: '/works/charcoal-dog.jpg' },
-  { id: 'molly', title: 'Molly', series: 'Drawings', medium: 'Graphite',status: 'nfs', image: '/works/molly.jpg' },
+  { id: 'molly', title: 'Molly', series: 'Drawings', medium: 'Graphite', status: 'nfs', image: '/works/molly.jpg' },
   { id: 'portrait-study', title: 'Portrait Study', series: 'Drawings', status: 'nfs', medium: 'Charcoal', image: '/works/portrait-study.jpg' },
   { id: 'jesse', title: 'Jesse & Tank(s)', series: 'Drawings', status: 'nfs', medium: 'Charcoal', image: '/works/jesse.jpg' },
 
